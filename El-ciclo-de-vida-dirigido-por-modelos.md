@@ -9,18 +9,19 @@ EL MDD identifica distintos tipos de modelos:
 - Modelos que representan el código fuente en sí mismo (IMs - Implementation Model).
 
 
+
 MDD contempla las siguientes fase:
 
 ## La conceptualización y la determinación de los requisitos de usuario
 
-* 
+ 
 
-## Análisis y descripción funcional
+- Análisis y descripción funcional
 
-## Diseño
+- Diseño
 
-## Codificación
+- Codificación
 
-## Testeo
+- Testeo
 
-## Emplazamiento
+- Emplazamiento
