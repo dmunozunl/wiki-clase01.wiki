@@ -17,5 +17,10 @@ A continuación se muestra los modelos resultantes de cada fase de del desarroll
 
 ![Ciclo de Vida](https://github.com/dmunozunl/wiki-clase01/blob/main/mdd_ciclo_vida.png?raw=true)
 
+En el desarrollo de software tradicional las transormaciones entre modelos la mayoría de veces son realizadas con la intervención humana, en cambio las transformaciones en MDD son ejecutadas por herramientas. A continuación se muestra los tres pasos principales en el proceso MDD:
+
+![Pasos](https://github.com/dmunozunl/wiki-clase01/blob/main/mdd_pasos_principales.png?raw=true)
+
+
 # Orígenes de MDD
 # Beneficios de MDD
