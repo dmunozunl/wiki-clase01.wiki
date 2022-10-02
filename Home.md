@@ -13,21 +13,9 @@ EL MDD identifica distintos tipos de modelos:
 - PSM - Platform Specific Model.- Modelos que especifican el sistema en términos de contrucciones de implementación disponibles en alguna tecnología específica
 - IMs - Implementation Model.- Modelos que representan el código fuente en sí mismo.
 
-MDD contempla las siguientes fase:
+A continuación se muestra los modelos resultantes de cada fase de del desarrollo de software:
 
-## La conceptualización y la determinación de los requisitos de usuario
-
- 
-
-- Análisis y descripción funcional
-
-- Diseño
-
-- Codificación
-
-- Testeo
-
-- Emplazamiento
+![Ciclo de Vida](https://github.com/dmunozunl/wiki-clase01/blob/main/mdd_ciclo_vida.png?raw=true)
 
 # Orígenes de MDD
 # Beneficios de MDD
