@@ -1,7 +1,9 @@
 
 
 
-# Descripción
+# Definición
+
+# El ciclo de vida
 
 El ciclo de vida dirigido por modelos está orientado a las fases de desarrollo de software tradicional, siendo la principal diferencia los productos o artefactos resultantes del proceso.
 
@@ -28,3 +30,6 @@ MDD contempla las siguientes fase:
 - Testeo
 
 - Emplazamiento
+
+# Orígenes de MDD
+# Beneficios de MDD
